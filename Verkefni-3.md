@@ -1,1 +1,2 @@
-e
+# Munurinn á Arduino Uno or Raspberry Pi (Helstu atriði) 
+* Raspberry pi hefur stýrikerfi

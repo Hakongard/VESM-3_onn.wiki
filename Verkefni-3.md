@@ -7,4 +7,4 @@
 
 
 ### 3.2
-
+![Kóðinn fyrir arduino](VESM-3_onn/Skjámynd 2020-10-20 091727.png)

@@ -6,9 +6,9 @@
 
 
 ### 3.2
-[Kóðinn fyrir arduino](https://github.com/Hakongard/VESM-3_onn/blob/master/Skj%C3%A1mynd%202020-10-20%20091727.png)
-[Kóðinn fyrir Rasspberry pi](https://github.com/Hakongard/VESM-3_onn/blob/master/Skj%C3%A1mynd%202020-10-20%20093555.png)
-[Video af 3.2](https://www.youtube.com/watch?v=O1ie5b9jpik)
+* [Kóðinn fyrir arduino](https://github.com/Hakongard/VESM-3_onn/blob/master/Skj%C3%A1mynd%202020-10-20%20091727.png)
+* [Kóðinn fyrir Rasspberry pi](https://github.com/Hakongard/VESM-3_onn/blob/master/Skj%C3%A1mynd%202020-10-20%20093555.png)
+* [Video af 3.2](https://www.youtube.com/watch?v=O1ie5b9jpik)
 
 
 

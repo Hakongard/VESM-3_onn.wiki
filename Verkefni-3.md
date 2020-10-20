@@ -9,6 +9,8 @@
 ### 3.2
 
 Kóðin fyrir arduino 
+
+
 `String data="Wassa";
 
 void setup() {

@@ -9,7 +9,7 @@
 [Kóðinn fyrir arduino](https://github.com/Hakongard/VESM-3_onn/blob/master/Skj%C3%A1mynd%202020-10-20%20091727.png)
 
 
-import serial
+`import serial
 import RPi.GPIO as GPIO
 import time
 
@@ -32,4 +32,4 @@ while True:
   msg = read_ser.decode('utf-8') # To convert byte strings to Unicode, líka hægt að nota bytes.decode(read_ser)
   print(msg) 
   if(msg.strip()=="Wassa"):
-      blink(11)
+      blink(11)`

@@ -14,7 +14,7 @@
 ### 3.3
 * [Kóðinn fyrir arduino](https://github.com/Hakongard/VESM-3_onn/blob/master/Skj%C3%A1mynd%202020-10-20%20094926.png)
 * [Kóðinn fyrir Raspberry pi](https://github.com/Hakongard/VESM-3_onn/blob/master/Skj%C3%A1mynd%202020-10-20%20095724.png)
-
+* [Video af 3.3](https://www.youtube.com/watch?v=txHv_lt5bJE)
 
 
 

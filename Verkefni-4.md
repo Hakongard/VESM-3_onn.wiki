@@ -1,3 +1,8 @@
 ###  4.1
 * [Kóðinn af 4.1](https://github.com/Hakongard/VESM-3_onn/blob/master/K%C3%B3%C3%B0i%20verkefni%204.1)
 * [Video af 4.1](https://www.youtube.com/watch?v=CkS6R1mYK18)
+
+
+
+### 4.2
+* [Kóðinn af 4.2](https://github.com/Hakongard/VESM-3_onn/blob/master/K%C3%B3%C3%B0i%20verkefni%204.2)
